@@ -10,7 +10,7 @@
         "css": [],
         "js": [
           "/_expo/static/js/web/_layout-2aa813c26ad1fb835694d3679c65d1ff.js",
-          "/_expo/static/js/web/index-37e3572db7e69d92c51e49f6eda4f6fe.js"
+          "/_expo/static/js/web/index-0e61955ad9fe68d512d9c369e38f591f.js"
         ]
       }
     },
@@ -68,7 +68,7 @@
     "js": [
       "/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js",
       "/_expo/static/js/web/__common-d4655316b91d832f8f51ac1cf68aa146.js",
-      "/_expo/static/js/web/entry-49a2281247987d3285bc93990dd6078d.js"
+      "/_expo/static/js/web/entry-992f972619568fe79ebb4a746d5bb560.js"
     ],
     "favicon": "/favicon.ico"
   },
